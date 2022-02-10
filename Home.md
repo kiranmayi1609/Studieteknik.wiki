@@ -1,5 +1,5 @@
 # Studieteknik
-### Målpind:
+### Målpind:Se Målpind
 ### Markdown
 ### Notateknik
 ### Planlægning af projekter : 
