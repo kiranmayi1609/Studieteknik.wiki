@@ -1,1 +1,1 @@
-###  Der introduces til repportskriving ,indeksering,notateknik,kortoplæg og gruppesamarbejde,samtidig med at den studerende dykker ned i nogle af de helt aktuelle fagrelevante emner 
+ Der introduces til repportskriving ,indeksering,notateknik,kortoplæg og gruppesamarbejde,samtidig med at den studerende dykker ned i nogle af de helt aktuelle fagrelevante emner 
